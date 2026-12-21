@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#e9c583" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <g id="antler" stroke-width="2.1">
+      <path d="M29 29C25 19 5 23 5 6M14 19Q4 19 1 12M20 21Q12 15 14 6M26 24Q21 16 24 12"/>
+      <path d="M4 31Q16 33 25 47M10 40L21 46 27 54" stroke-width="1.5"/>
+      <path d="M11 29Q21 27 28 34" stroke-width="1.3"/>
+    </g>
+  </defs>
+  <use href="#antler"/><use href="#antler" transform="translate(64) scale(-1 1)"/>
+  <path d="M32 3Q33 12 38 15Q33 17 32 24Q31 17 26 15Q31 12 32 3Z" fill="#e9c583"/>
+  <path d="M32 27 47 36 32 54 17 36Z" stroke-width="1.8"/>
+  <path d="M20 36Q32 24 44 36Q32 49 20 36Z" stroke-width="1.45"/>
+  <path d="M32 31 35 36 32 41 29 36Z" fill="#90eacf" stroke="none"/>
+  <path d="M32 52v8m-3-1 3 4 3-4"/>
+  <circle cx="32" cy="47" r="1" fill="#e9c583"/>
+</svg>
